@@ -21,4 +21,4 @@ Se adjunta a continuación el documento que contiene el Diseño de Casos de Prue
 
 Se adjunta también el documento en el que se aborda brevemente el plan de pruebas definido y la implementación de las mismas. Este documento ha sido realizado por David Dionisio Laureano y Sebastián Medina Sánchez.
 
-[Descargar Documento PDF - Nombre Documento]
+[Descargar Documento PDF - Informe-ISO2-2025-GRUPO3C01-TESTING-P1.pdf](https://github.com/cocoft583/ISO_II_3C1_Testing_P1/blob/79cea639b36e3466ae975352a430b1e3fef23e79/Informe-ISO2-2025-Grupo3c1-Testing-P1.pdf)
