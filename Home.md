@@ -14,3 +14,8 @@ La realización de cada apartado ha sido realizada por cada una de las parejas q
 | **Problema 1 (ET.02.02)** | **Paso 1: Implementación del Programa** | Andrés Doncel - Adrián Delgado |
 | **Problema 1 (ET.02.02)** | **Paso 2: Diseño de Casos de Prueba (Ejercicio Teórico)** | Alberto Barato - Jorge Assís de Oliveira |
 | **Problema 1 (ET.02.02)** | **Paso 3: Implementación de Pruebas jUnit (Prácticas)** | David Dionisio - Sebastián Medina |
+
+
+Se adjunta a continuación el documento que contiene el Diseño de Casos de Prueba realizado por Alberto Barato Lindo y Jorge Assís de Oliveira Cancho.
+
+[Descargar Documento PDF]https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/alberto_barato_alu_uclm_es/IQDOP5i5rby4To8i2wl6dHpeAaydr4SpVFnYyIGnh5gPDSk?e=DzFPwe
