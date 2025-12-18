@@ -6,3 +6,11 @@
 </div>
 
 Este repositorio contiene la implementación, desarrollo de los casos de pruebas y las pruebas generadas para JUnit del problema 1.
+
+La realización de cada apartado ha sido realizada por cada una de las parejas que fueron definidas. El reparto del trabajo se adjunta a continuación:
+
+| Problema | Tarea | Pareja Responsable |
+| :---: | :---: | :---: |
+| **Problema 1 (ET.02.02)** | **Paso 1: Implementación del Programa** | Andrés Doncel - Adrián Delgado |
+| **Problema 1 (ET.02.02)** | **Paso 2: Diseño de Casos de Prueba (Ejercicio Teórico)** | Alberto Barato - Jorge Assís de Oliveira |
+| **Problema 1 (ET.02.02)** | **Paso 3: Implementación de Pruebas jUnit (Prácticas)** | David Dionisio - Sebastián Medina |
