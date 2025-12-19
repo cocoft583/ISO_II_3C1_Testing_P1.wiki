@@ -22,3 +22,38 @@ Se adjunta también el documento en el que se aborda brevemente el plan de prueb
 
 [Descargar Documento PDF - Informe-ISO2-2025-GRUPO3C01-TESTING-P1.pdf](https://github.com/user-attachments/files/24244404/Informe-ISO2-2025-Grupo3c1-Testing-P1.pdf)
 
+<br>
+<br>
+
+<table align="center">
+  <tr>
+    <th>Documento</th>
+    <th>Descripción</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/user-attachments/files/24244020/ISO2-2025-GRUPO3C01-TESTING-P1.pdf">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/PDF_file_icon.svg" width="60"><br>
+        <strong>ISO2-2025-Grupo3c1-Testing-P1.pdf</strong>
+      </a>
+    </td>
+    <td>
+      Diseño de Casos de Prueba realizado por <strong>Alberto Barato Lindo</strong> y
+      <strong>Jorge Assis de Oliveira Cancho</strong>.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/user-attachments/files/24244404/Informe-ISO2-2025-Grupo3c1-Testing-P1.pdf">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/PDF_file_icon.svg" width="60"><br>
+        <strong>Informe-ISO2-2025-Grupo3c1-Testing-P1.pdf</strong>
+      </a>
+    </td>
+    <td>
+      Documento que describe el plan de pruebas y su implementación, elaborado por
+      <strong>Sebastián Medina Sánchez</strong> y
+      <strong>David Dionisio Laureano</strong>.
+    </td>
+  </tr>
+</table>
+
