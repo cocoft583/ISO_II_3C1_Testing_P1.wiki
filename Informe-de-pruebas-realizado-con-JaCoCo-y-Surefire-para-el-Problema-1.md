@@ -1,5 +1,6 @@
 Esta página contiene el informe de pruebas realizado por David Dionisio Laureano y Sebastián Medina Sánchez usando los plugins de JaCoCo y Surefire.
-Las imágenes mostradas a continuación muestran los documentos resultantes de la ejecución de los tests, se muestra tanto el informe generado por Surefire como por JaCoCo.
+
+A continuación se muestran los informes generados tras la ejecución del conjunto de pruebas unitarias, incluyendo tanto el informe de resultados de ejecución proporcionado por Surefire come el informe de cobertura generado por JaCoCo.
 
 <img width="1901" height="993" alt="Captura de pantalla 2025-12-19 121838" src="https://github.com/user-attachments/assets/ea7e617f-a53e-4bc3-9938-0b1b23ce78cf" />
 
