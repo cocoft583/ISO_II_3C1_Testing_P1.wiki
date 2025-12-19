@@ -5,7 +5,9 @@
 
 </div>
 
-Este repositorio contiene la implementación, desarrollo de los casos de pruebas y las pruebas generadas para JUnit del problema 1. La realización de cada apartado ha sido realizada por cada una de las parejas que fueron definidas. El reparto del trabajo se adjunta a continuación:
+Este repositorio contiene la implementación, desarrollo de los casos de pruebas y las pruebas generadas para JUnit del problema 1. 
+
+La realización de cada apartado ha sido realizada por cada una de las parejas que fueron definidas. El reparto del trabajo se adjunta a continuación:
 
 | Problema | Tarea | Pareja Responsable |
 | :---: | :---: | :---: |
