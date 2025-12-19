@@ -11,4 +11,6 @@ Las imágenes mostradas a continuación muestran los documentos resultantes de l
 
 <img width="1919" height="991" alt="Captura de pantalla 2025-12-19 121430" src="https://github.com/user-attachments/assets/d27dfd52-3aa1-41a1-9b12-21819e51c4fa" />
 
-Para obtener información más detalla acerca de la elección de los valores de prueba, la estrategia de combinación y cobertura y un análisis más detallado de los resultados de ejecución de las pruebas, se recomienda acceder al siguiente documento, que aborda todos estos aspectos. [Informe realización de pruebas para el problema 1](https://github.com/cocoft583/ISO_II_3C1_Testing_P1/blob/c1d30acffd67c9f906bc96a2652b457f6a08c520/doc/Informe-ISO2-2025-Grupo3c1-Testing-P1.pdf)
+Para obtener información más detalla acerca de la elección de los valores de prueba, la estrategia de combinación y cobertura y un análisis más detallado de los resultados de ejecución de las pruebas, se recomienda acceder al siguiente documento, que aborda todos estos aspectos. 
+
+[Informe realización de pruebas para el problema 1](https://github.com/cocoft583/ISO_II_3C1_Testing_P1/blob/c1d30acffd67c9f906bc96a2652b457f6a08c520/doc/Informe-ISO2-2025-Grupo3c1-Testing-P1.pdf)
