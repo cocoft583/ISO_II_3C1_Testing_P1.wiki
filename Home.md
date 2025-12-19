@@ -17,8 +17,6 @@ Este repositorio contiene la implementación, desarrollo de los casos de pruebas
 Se adjunta a continuación el documento que contiene el Diseño de Casos de Prueba realizado por Alberto Barato Lindo y Jorge Assís de Oliveira Cancho.
 
 [Descargar Documento PDF - ISO2-2025-GRUPO3C01-TESTING-P1.pdf](https://github.com/user-attachments/files/24244020/ISO2-2025-GRUPO3C01-TESTING-P1.pdf)
-[Informe-ISO2-2025-Grupo3c1-Testing-P1.pdf](https://github.com/user-attachments/files/24244378/Informe-ISO2-2025-Grupo3c1-Testing-P1.pdf)
-
 
 Se adjunta también el documento en el que se aborda brevemente el plan de pruebas definido y la implementación de las mismas. Este documento ha sido realizado por David Dionisio Laureano y Sebastián Medina Sánchez.
 
